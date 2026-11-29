@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "date": "2026-11-30",
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Interior-Tools-Update/releases/download/v1.0.1/anzia_interior_tools_v1.0.1.rbz",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Interior-Tools-Update/releases/download/v1.0.2/anzia_interior_tools_v1.0.2.rbz",
   "license_change": false,
   "notes": [
     "Floor Generator: fitur baru pembuat penutup lantai (keramik, granit, SPC, vinyl, parket) pola Grid, Parquet, Chevron",
