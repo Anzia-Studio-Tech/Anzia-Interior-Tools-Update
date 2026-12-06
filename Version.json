@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
-  "date": "2026-11-30",
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Interior-Tools-Update/releases/download/v1.0.2/anzia_interior_tools_v1.0.2.rbz",
+  "version": "1.0.5",
+  "date": "2026-12-06",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Interior-Tools-Update/releases/download/v1.0.5/anzia_interior_tools_v1.0.5.rbz",
   "license_change": false,
   "notes": [
-    "Floor Generator: fitur baru pembuat penutup lantai (keramik, granit, SPC, vinyl, parket) pola Grid, Parquet, Chevron",
-    "Kitchen Set Generator: 5 template baru, gaya pintu shaker/handle/kaca, dan pilihan susunan muka per modul",
-    "Acoustic Wedge (Wall Panel): perbaikan lubang pada face lengkung atau tidak beraturan",
-    "Source code plugin kini terenkripsi"
+    "Perbaikan sistem pembentukan profile pada wall moulding",
+    "penyesuaian parameter template wall moulding",
+    "optimasi fitur update untuk revisi model",
+    "penyesuaian pembacaan layout pada mode custom wall moulding"
   ]
 }
