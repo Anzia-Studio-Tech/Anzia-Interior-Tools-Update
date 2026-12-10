@@ -1,12 +1,12 @@
 {
-  "version": "1.0.5",
-  "date": "2026-12-06",
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Interior-Tools-Update/releases/download/v1.0.5/anzia_interior_tools_v1.0.5.rbz",
+  "version": "1.0.6",
+  "date": "2026-12-11",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Interior-Tools-Update/releases/download/v1.0.6/anzia_interior_tools_v1.0.6.rbz",
   "license_change": false,
   "notes": [
-    "Perbaikan sistem pembentukan profile pada wall moulding",
-    "penyesuaian parameter template wall moulding",
-    "optimasi fitur update untuk revisi model",
-    "penyesuaian pembacaan layout pada mode custom wall moulding"
+    "Perbaikan sistem pembentukan wall panel generator",
+    "penyesuaian posisi wall panel generator",
+    "peningkatan kolom preview wall panel generator",
+    "penyesuaian pembacaan layout face target pada wall panel generator"
   ]
 }
