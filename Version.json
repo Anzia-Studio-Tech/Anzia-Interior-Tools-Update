@@ -1,12 +1,12 @@
 {
-  "version": "1.0.6",
-  "date": "2026-12-11",
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Interior-Tools-Update/releases/download/v1.0.6/anzia_interior_tools_v1.0.6.rbz",
+  "version": "1.1.0",
+  "date": "2026-12-16",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Interior-Tools-Update/releases/download/v1.1.0/anzia_interior_tools_v1.1.0.rbz",
   "license_change": false,
   "notes": [
-    "Perbaikan sistem pembentukan wall panel generator",
-    "penyesuaian posisi wall panel generator",
-    "peningkatan kolom preview wall panel generator",
-    "penyesuaian pembacaan layout face target pada wall panel generator"
+    "peningkatan cabinet maker untuk layout path melengkung",
+    "tambahan parameter heandel pintu pada cabinet maker",
+    "peningkatan partition builder dalam membaca face target ",
+    "peningkatan fitur arah material pada partition builder"
   ]
 }
